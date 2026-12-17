@@ -1,9 +1,11 @@
 # Hey, I'm Raahul Shenoy 👋
 
- I'm a Computer Science student passionate about Machine Learning, DSA, and software development. I enjoy building projects, solving problems, and continuously learning new technologies.
+I'm a Computer Science student passionate about building things, solving problems, and exploring technology.
 
- From AIML models to web applications and puzzle games, GitHub is where I experiment, create, and document my journey.
+My interests span **Machine Learning, Data Structures & Algorithms, Full-Stack Development, and Cloud & DevOps**. I enjoy turning ideas into practical projects, experimenting with new technologies, and continuously improving my technical skills.
 
- Always learning. Always building. 🚀
+From developing ML models and web applications to exploring cloud infrastructure and automation, I use GitHub to build, experiment, and document my journey.
+
+Always learning. Always building. 🚀
 
 ## Carpe Diem!
